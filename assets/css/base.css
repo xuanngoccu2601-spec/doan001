@@ -1,0 +1,12 @@
+/* --- BASE CSS (Cấu hình chung) --- */
+:root {
+    --primary-blue: #0e4f72; /* Màu xanh chủ đạo UNETI */
+    --text-white: #ffffff;
+    --text-black: #333333;
+    --shadow-light: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5;
+}

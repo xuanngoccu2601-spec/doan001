@@ -1,0 +1,145 @@
+/* --- CẤU HÌNH CƠ BẢN --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+a { text-decoration: none; }
+
+/* --- TRANG INDEX --- */
+.welcome-body {
+    background-color: #0e4f72; /* Màu xanh nền */
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* QUAY LẠI CĂN GIỮA NHƯ CŨ */
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- HÌNH NỀN MỜ --- */
+.bg-obj {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.15;
+    z-index: 0;
+}
+.bg-obj img { display: block; width: 100%; height: auto; }
+
+/* 1. QUYỂN VỞ (ĐÃ SỬA: CHUYỂN SANG GÓC TRÁI) */
+.bg-notebook {
+    top: 50px;
+    left: 50px;      /* Nằm bên TRÁI */
+    right: auto;     /* Bỏ bên phải đi */
+    width: 350px;    /* Cho to ra chút nhìn cho sướng */
+    transform: rotate(15deg); /* Xoay ngược lại tí cho đẹp */
+}
+
+/* 2. CÁI CẶP (Vẫn góc dưới phải) */
+.bg-bag {
+    bottom: -30px;
+    right: -20px;
+    width: 320px;
+    transform: rotate(-5deg);
+}
+
+/* --- CONTAINER CHÍNH --- */
+.container-center {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 750px; /* Mở rộng khung để chứa chữ to không bị xuống dòng xấu */
+    padding: 20px;
+}
+
+/* --- HEADER (Chữ + Logo) --- */
+.welcome-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Căn giữa dọc */
+    margin-bottom: 60px; /* Tăng khoảng cách xuống nút */
+}
+
+.welcome-text {
+    color: white;
+    flex: 1;
+    margin-right: 40px; /* Tăng khoảng cách tách biệt với logo */
+}
+
+/* --- PHÓNG TO CHỮ --- */
+.welcome-text h1 {
+    font-size: 50px; /* SIÊU TO */
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.welcome-text h2 {
+    font-size: 22px; /* TO HƠN */
+    font-weight: 500;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.welcome-text p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* --- LOGO UNETI (PHÓNG TO) --- */
+.uneti-box {
+    width: 140px;  /* TO HƠN (Cũ là 80px) */
+    height: 140px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* margin-left: 10px; -> Đẩy sang phải bằng margin-right của text rồi */
+}
+
+.uneti-box img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* --- CÁC NÚT BẤM --- */
+.role-selection {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.role-card {
+    background-color: white;
+    width: 100%;
+    height: 120px; /* Nút cao hơn cho cân đối với chữ to */
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease;
+    cursor: pointer;
+}
+
+.role-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card-img {
+    width: 80px; /* Icon to hơn */
+    height: 80px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-img img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.card-text {
+    font-size: 28px; /* Chữ trong nút to đùng */
+    font-weight: 700;
+    color: #333;
+}
